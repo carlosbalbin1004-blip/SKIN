@@ -1,0 +1,79 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #faf9f7;
+  color: #2a2a2a;
+  overflow-x: hidden;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero .content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.btn {
+  background: #c19a6b;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #b5895d;
+}
+
+.section {
+  padding: 100px 10%;
+  background: #fff;
+  animation: fadeUp 1.5s ease;
+}
+
+.section:nth-child(even) {
+  background: #f3f2ef;
+}
+
+h2 {
+  font-size: 1.8em;
+  color: #4a3b2d;
+  margin-bottom: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  background: #2a2a2a;
+  color: #f1f1f1;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
